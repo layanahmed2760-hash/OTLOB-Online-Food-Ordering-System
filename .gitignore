@@ -1,0 +1,28 @@
+# Generated NetBeans files
+/build/
+/dist/
+/nbproject/private/
+*.class
+
+# Private user and transaction data
+/BinaryFiles/
+/TextFiles/
+/src/TextFiles/*
+
+# Keep restaurant, menu and voucher sample data
+!/src/TextFiles/restaurants.dat
+!/src/TextFiles/menus.dat
+!/src/TextFiles/vouchers.txt
+
+# Old project folders outside src
+/food/
+/storage/
+/ui/
+/test/
+/Main.java
+/food.txt
+
+# Temporary and system files
+test.dat
+.DS_Store
+Thumbs.db
